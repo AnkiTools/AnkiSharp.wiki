@@ -19,4 +19,4 @@ means that your deck in anki will have this name.
 
 #### Next
 
-The next step of your tutorial is : [AddItem]()
+The next step of your tutorial is : [AddItem](https://github.com/AnkiTools/AnkiSharp/wiki/AddItem)
