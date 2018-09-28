@@ -35,7 +35,7 @@ Don't hesitate to mix them if you have an idea, get your hands dirty.
 
 #### Start
 
-Here is you starting point : 
+Here is you starting point : [Anki constructor](https://github.com/AnkiTools/AnkiSharp/wiki/Anki-constructor)
 
 You can then click on "Next function" on the bottom of each wiki page to follow the entire tutorial.
 
